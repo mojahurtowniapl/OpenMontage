@@ -47,10 +47,10 @@ Lokalizacja: `5314497507716897686` · [Mapy](https://maps.google.com/maps?cid=36
 ## Szybkie poprawki (do zrobienia od ręki po akceptacji)
 
 - [x] Odpowiedzi na 2 opinie (27.10) · [x] poprawa 2 starych odpowiedzi (27.10)
-- [x] Nowy opis (27.10)
+- [x] Nowy opis (27.10) · [ ] poprawka normy w opisie (zatwierdzona 28.11, do wykonania w Chrome): usunąć „PN-B-10110, klasy Q1–Q4”, wstawić zasady dla tynków (WT ITB, kat. IV)
 - [x] 9 usług z opisami (27.10)
 - [x] Kategorie (27.10): usunięte Budowa domów, Budownictwo mieszkalne, Dekorator wnętrz; dodane Płyty g-k; Złota rączka zostaje; bez Tynkarza (robimy gładzie, nie tynki)
 - [x] Link www z UTM (27.10) · [ ] link cennika rolicz.com → rolicz.pl (do sprawdzenia)
 - [ ] Adres ukryty – zmiana z 27.10 ODRZUCONA przez automatyczną moderację Google (28.10). Nie ponawiać; jedno odwołanie z CEIDG + zdjęciem budynku + zdjęciami realizacji u klientów. Prośby o trasę (~30/mies.) to nie przejazdy właściciela (etykieta „Dom” wskazuje sam adres).
-- [ ] Pierwszy post + 10 świeżych zdjęć
+- [x] Pierwsze posty #1–#3 (01–03.11) · [ ] #4–#10 od 02.12 co środę (lokalny Chrome)
 - [ ] Link/QR do opinii: https://search.google.com/local/writereview?placeid=ChIJrU6WH01FBEcR7rlhqjyzVTI

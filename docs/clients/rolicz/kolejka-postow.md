@@ -1,6 +1,6 @@
 # Kolejka postów GBP – szkice do akceptacji
 
-Rytm: 1 post/tydz., wtorek 8:00. Każdy post: 1 zdjęcie z `5-ZDJECIA-REALIZACJE`, przycisk „Zadzwoń”.
+Rytm: 1 post/tydz., środa 8:00 (od 02.12.2026). Każdy post: 1 zdjęcie z `5-ZDJECIA-REALIZACJE`, przycisk „Zadzwoń”.
 [?] = fakt do potwierdzenia przez Zygmunta.
 
 | # | Data | Realizacja | Temat | Zdjęcie | Status |
@@ -8,26 +8,26 @@ Rytm: 1 post/tydz., wtorek 8:00. Każdy post: 1 zdjęcie z `5-ZDJECIA-REALIZACJE
 | 1 | 01.11 | Otusz | Start serii – pokój po gładziach | 20260801_122221 | opublikowany |
 | 2 | 01.11 | Otusz | Ogrzewanie podłogowe i wylewki | 20260813_135222 | opublikowany 01.11 (zaakceptowany) |
 | 3 | 03.11 | Otusz | Łazienka: hydroizolacja + odpływ liniowy | 20260629_205545 | opublikowany 03.11 (potwierdzone) |
-| 4 | 17.11 | Winiary | Łazienka: stelaż + zabudowa g-k | 20260309_173312 | zaakceptowany – czeka (brak kredytów Markifact) |
-| 5 | 24.11 | Otusz | Poddasze z belkami – gładzie przy drewnie | 20260827_165023 | zaakceptowany – czeka (brak kredytów Markifact) |
-| 6 | 01.12 | Otusz | Odbiór gładzi światłem bocznym | 20260826_174712 | zaakceptowany – czeka (brak kredytów Markifact) |
-| 7 | 08.12 | Winiary | Prysznic walk-in z odpływem liniowym | 20260402_194543 | zaakceptowany – czeka (brak kredytów Markifact) |
-| 8 | 15.12 | Otusz | Okna dachowe i obróbki | 20260831_090618 | zaakceptowany – czeka (brak kredytów Markifact) |
-| 9 | 22.12 | Winiary | Efekt: łazienka z LED | 20260618_194326 | zaakceptowany – czeka (brak kredytów Markifact) |
-| 10 | 29.12 | — | Kto robi – Zygmunt Rolicz | 20260316_135538 | zaakceptowany – czeka (brak kredytów Markifact) |
+| 4 | 02.12 | Winiary | Łazienka: stelaż + zabudowa g-k | 20260309_173312 | zaakceptowany – do publikacji (Chrome, lokalnie) |
+| 5 | 09.12 | Otusz | Poddasze z belkami – gładzie przy drewnie | 20260827_165023 | zaakceptowany – do publikacji |
+| 6 | 16.12 | Otusz | Odbiór gładzi światłem bocznym | 20260826_174712 | poprawiony 28.11 (norma) – do publikacji |
+| 9 | 23.12 | Winiary | Efekt: łazienka z LED (życzenia świąteczne) | 20260618_194326 | zaakceptowany – do publikacji |
+| 7 | 30.12 | Winiary | Prysznic walk-in z odpływem liniowym | 20260402_194543 | zaakceptowany – do publikacji |
+| 8 | 06.01 | Otusz | Okna dachowe i obróbki | 20260831_090618 | zaakceptowany – do publikacji |
+| 10 | 13.01 | — | Kto robi – Zygmunt Rolicz | 20260316_135538 | zaakceptowany – do publikacji |
 
 Pełne teksty: w rozmowie z 01.11.2026 (do wklejenia po akceptacji).
 
 Zdjęcia #3–#10 zmniejszone (2048 px), bez EXIF/GPS, wgrane do Markifact (file-…-uf-rolicz_p03…p10.jpg).
-Daty #4–#10 do przesunięcia o tydzień po doładowaniu kredytów (od 10.11).
+28.11: nowe daty zatwierdzone; #9 (życzenia) przesunięty na 23.12. Publikacja przez Claude w lokalnym Chrome (droga 1) – Markifact bez kredytów.
 
-## Teksty #4–#10 (zaakceptowane 01.11) – zdjęcia: OneDrive `ROLICZ-MARKETING/2-DO-AKCEPTACJI/posty-wizytowka/post_NN.jpg`
+## Teksty #4–#10 (zaakceptowane 01.11, #6 poprawiony 28.11) – zdjęcia: OneDrive `ROLICZ-MARKETING/2-DO-AKCEPTACJI/posty-wizytowka/post_NN.jpg`
 
 **#4 (post_04.jpg)** Mieszkanie na Winiarach w Poznaniu: zabudowa stelaża WC i ścian z płyt gipsowo-kartonowych w łazience. Stelaż mocowany i wypoziomowany przed zamknięciem, płyty wodoodporne, przygotowane pod płytki. Dobra zabudowa to proste krawędzie i zero pękających narożników po pół roku.
 
 **#5 (post_05.jpg)** Poddasze z widocznymi belkami w Otuszu. To najtrudniejsze miejsca przy gładziach: styk tynku z drewnem, skosy, naroża. Belki zabezpieczone taśmą, gładź prowadzona do krawędzi, bez zabrudzeń na drewnie. Detal przy belce widać od razu – tu nie ma miejsca na „jakoś to będzie”.
 
-**#6 (post_06.jpg)** Tak odbieramy gładzie: lampa przy samej ścianie, światło pod kątem. W zwykłym świetle każda ściana wygląda dobrze, ale pod lampą widać każdą falę. Zanim wejdzie farba, poprawiamy wszystko, co pokaże lampa. Klasy jakości Q1–Q4 opisuje norma, a my robimy pod tę, którą ustalimy z inwestorem. Chcesz wiedzieć, na co patrzeć przy odbiorze? Zadzwoń.
+**#6 (post_06.jpg)** Tak odbieramy gładzie: lampa przy samej ścianie, światło pod kątem. W zwykłym świetle każda ściana wygląda dobrze, ale pod lampą widać każdą falę. Zanim wejdzie farba, poprawiamy wszystko, co pokaże lampa. Polskiej normy na samą gładź nie ma – odbiera się ją według zasad dla tynków (kat. IV), a wyższą klasę (np. Q4) trzeba wpisać do umowy. Chcesz wiedzieć, na co patrzeć przy odbiorze? Zadzwoń.
 
 **#7 (post_07.jpg)** Prysznic walk-in w mieszkaniu na Winiarach: szyba, odpływ liniowy przy ścianie, spadek w jedną stronę. Wygląda prosto, ale wymaga precyzji – woda ma spłynąć, zanim dotrze do krawędzi. Pod spodem hydroizolacja i taśmy, o których pisaliśmy wcześniej.
 
