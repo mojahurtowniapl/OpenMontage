@@ -8,18 +8,19 @@ Rytm: 1 post/tydz., środa 8:00 (od 02.12.2026). Każdy post: 1 zdjęcie z `5-ZD
 | 1 | 01.11 | Otusz | Start serii – pokój po gładziach | 20260801_122221 | opublikowany |
 | 2 | 01.11 | Otusz | Ogrzewanie podłogowe i wylewki | 20260813_135222 | opublikowany 01.11 (zaakceptowany) |
 | 3 | 03.11 | Otusz | Łazienka: hydroizolacja + odpływ liniowy | 20260629_205545 | opublikowany 03.11 (potwierdzone) |
-| 4 | 02.12 | Winiary | Łazienka: stelaż + zabudowa g-k | 20260309_173312 | zaakceptowany – do publikacji (Chrome, lokalnie) |
-| 5 | 09.12 | Otusz | Poddasze z belkami – gładzie przy drewnie | 20260827_165023 | zaakceptowany – do publikacji |
-| 6 | 16.12 | Otusz | Odbiór gładzi światłem bocznym | 20260826_174712 | poprawiony 28.11 (norma) – do publikacji |
-| 9 | 23.12 | Winiary | Efekt: łazienka z LED (życzenia świąteczne) | 20260618_194326 | zaakceptowany – do publikacji |
-| 7 | 30.12 | Winiary | Prysznic walk-in z odpływem liniowym | 20260402_194543 | zaakceptowany – do publikacji |
-| 8 | 06.01 | Otusz | Okna dachowe i obróbki | 20260831_090618 | zaakceptowany – do publikacji |
-| 10 | 13.01 | — | Kto robi – Zygmunt Rolicz | 20260316_135538 | zaakceptowany – do publikacji |
+| 4 | 02.12 | Winiary | Łazienka: stelaż + zabudowa g-k | 20260309_173312 | zaplanowany 02.12.2026 8:00 (API, 28.11) |
+| 5 | 09.12 | Otusz | Poddasze z belkami – gładzie przy drewnie | 20260827_165023 | zaplanowany 09.12.2026 8:00 (API, 28.11) |
+| 6 | 16.12 | Otusz | Odbiór gładzi światłem bocznym | 20260826_174712 | zaplanowany 16.12.2026 8:00 (API, 28.11) |
+| 9 | 23.12 | Winiary | Efekt: łazienka z LED (życzenia świąteczne) | 20260618_194326 | zaplanowany 23.12.2026 8:00 (API, 28.11) |
+| 7 | 30.12 | Winiary | Prysznic walk-in z odpływem liniowym | 20260402_194543 | zaplanowany 30.12.2026 8:00 (API, 28.11; w weryfikacji Google) |
+| 8 | 06.01 | Otusz | Okna dachowe i obróbki | 20260831_090618 | zaplanowany 06.01.2027 8:00 (API, 28.11; w weryfikacji Google) |
+| 10 | 13.01 | — | Kto robi – Zygmunt Rolicz | 20260316_135538 | zaplanowany 13.01.2027 8:00 (API, 28.11) |
 
 Pełne teksty: w rozmowie z 01.11.2026 (do wklejenia po akceptacji).
 
 Zdjęcia #3–#10 zmniejszone (2048 px), bez EXIF/GPS, wgrane do Markifact (file-…-uf-rolicz_p03…p10.jpg).
 28.11: nowe daty zatwierdzone; #9 (życzenia) przesunięty na 23.12. Publikacja przez Claude w lokalnym Chrome (droga 1) – Markifact bez kredytów.
+28.11: #4–#10 zaplanowane przez Google Business Profile API (Composio), zdjęcia z OneDrive `posty-wizytowka/`, przycisk „Zadzwoń”.
 
 ## Teksty #4–#10 (zaakceptowane 01.11, #6 poprawiony 28.11) – zdjęcia: OneDrive `ROLICZ-MARKETING/2-DO-AKCEPTACJI/posty-wizytowka/post_NN.jpg`
 
