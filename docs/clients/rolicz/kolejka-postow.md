@@ -12,8 +12,8 @@ Rytm: 1 post/tydz., środa 8:00 (od 02.12.2026). Każdy post: 1 zdjęcie z `5-ZD
 | 5 | 09.12 | Otusz | Poddasze z belkami – gładzie przy drewnie | 20260827_165023 | zaplanowany 09.12.2026 8:00 (API, 28.11) |
 | 6 | 16.12 | Otusz | Odbiór gładzi światłem bocznym | 20260826_174712 | zaplanowany 16.12.2026 8:00 (API, 28.11) |
 | 9 | 23.12 | Winiary | Efekt: łazienka z LED (życzenia świąteczne) | 20260618_194326 | zaplanowany 23.12.2026 8:00 (API, 28.11) |
-| 7 | 30.12 | Winiary | Prysznic walk-in z odpływem liniowym | 20260402_194543 | zaplanowany 30.12.2026 8:00 (API, 28.11; w weryfikacji Google) |
-| 8 | 06.01 | Otusz | Okna dachowe i obróbki | 20260831_090618 | zaplanowany 06.01.2027 8:00 (API, 28.11; w weryfikacji Google) |
+| 7 | 30.12 | Winiary | Prysznic walk-in z odpływem liniowym | 20260402_194543 | zaplanowany 30.12.2026 8:00 (API, 28.11) |
+| 8 | 06.01 | Otusz | Okna dachowe i obróbki | 20260831_090618 | zaplanowany 06.01.2027 8:00 (API, 28.11) |
 | 10 | 13.01 | — | Kto robi – Zygmunt Rolicz | 20260316_135538 | zaplanowany 13.01.2027 8:00 (API, 28.11) |
 
 Pełne teksty: w rozmowie z 01.11.2026 (do wklejenia po akceptacji).
