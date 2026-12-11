@@ -8,8 +8,8 @@ Rytm: 1 post/tydz., środa 8:00 (od 02.12.2026). Każdy post: 1 zdjęcie z `5-ZD
 | 1 | 01.11 | Otusz | Start serii – pokój po gładziach | 20260801_122221 | opublikowany |
 | 2 | 01.11 | Otusz | Ogrzewanie podłogowe i wylewki | 20260813_135222 | opublikowany 01.11 (zaakceptowany) |
 | 3 | 03.11 | Otusz | Łazienka: hydroizolacja + odpływ liniowy | 20260629_205545 | opublikowany 03.11 (potwierdzone) |
-| 4 | 02.12 | Winiary | Łazienka: stelaż + zabudowa g-k | 20260309_173312 | zaplanowany 02.12.2026 8:00 (API, 28.11) |
-| 5 | 09.12 | Otusz | Poddasze z belkami – gładzie przy drewnie | 20260827_165023 | zaplanowany 09.12.2026 8:00 (API, 28.11) |
+| 4 | 02.12 | Winiary | Łazienka: stelaż + zabudowa g-k | 20260309_173312 | opublikowany 02.12 (LIVE, sprawdzone 11.12) |
+| 5 | 09.12 | Otusz | Poddasze z belkami – gładzie przy drewnie | 20260827_165023 | opublikowany 09.12 (LIVE, sprawdzone 11.12) |
 | 6 | 16.12 | Otusz | Odbiór gładzi światłem bocznym | 20260826_174712 | zaplanowany 16.12.2026 8:00 (API, 28.11) |
 | 9 | 23.12 | Winiary | Efekt: łazienka z LED (życzenia świąteczne) | 20260618_194326 | zaplanowany 23.12.2026 8:00 (API, 28.11) |
 | 7 | 30.12 | Winiary | Prysznic walk-in z odpływem liniowym | 20260402_194543 | zaplanowany 30.12.2026 8:00 (API, 28.11) |
