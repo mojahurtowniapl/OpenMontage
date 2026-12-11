@@ -54,3 +54,4 @@ Lokalizacja: `5314497507716897686` · [Mapy](https://maps.google.com/maps?cid=36
 - [ ] Adres ukryty – zmiana z 27.10 ODRZUCONA przez automatyczną moderację Google (28.10). Nie ponawiać; jedno odwołanie z CEIDG + zdjęciem budynku + zdjęciami realizacji u klientów. Prośby o trasę (~30/mies.) to nie przejazdy właściciela (etykieta „Dom” wskazuje sam adres).
 - [x] Pierwsze posty #1–#3 (01–03.11) · [x] #4–#10 zaplanowane 28.11 (02.12–13.01, środy 8:00)
 - [ ] Link/QR do opinii: https://search.google.com/local/writereview?placeid=ChIJrU6WH01FBEcR7rlhqjyzVTI
+- [x] Stare posty 2024 (19 szt.) usunięte (11.12) · post #1 bez obietnicy klasy Q3/Q4 (11.12)

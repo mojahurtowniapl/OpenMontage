@@ -5,7 +5,7 @@ Rytm: 1 post/tydz., środa 8:00 (od 02.12.2026). Każdy post: 1 zdjęcie z `5-ZD
 
 | # | Data | Realizacja | Temat | Zdjęcie | Status |
 |---|---|---|---|---|---|
-| 1 | 01.11 | Otusz | Start serii – pokój po gładziach | 20260801_122221 | opublikowany |
+| 1 | 01.11 | Otusz | Start serii – pokój po gładziach | 20260801_122221 | opublikowany; 11.12 usunięte „klasie Q3/Q4” → „światłem bocznym” |
 | 2 | 01.11 | Otusz | Ogrzewanie podłogowe i wylewki | 20260813_135222 | opublikowany 01.11 (zaakceptowany) |
 | 3 | 03.11 | Otusz | Łazienka: hydroizolacja + odpływ liniowy | 20260629_205545 | opublikowany 03.11 (potwierdzone) |
 | 4 | 02.12 | Winiary | Łazienka: stelaż + zabudowa g-k | 20260309_173312 | opublikowany 02.12 (LIVE, sprawdzone 11.12) |
@@ -37,3 +37,8 @@ Zdjęcia #3–#10 zmniejszone (2048 px), bez EXIF/GPS, wgrane do Markifact (file
 **#9 (post_09.jpg)** Mieszkanie na Winiarach – efekt końcowy w łazience. Duże płyty, podświetlenie LED we wnęce, równe fugi. Od stelaża i płyt g-k do odbioru. Spokojnych świąt od całej ekipy!
 
 **#10 (post_10.jpg)** Zygmunt Rolicz – wykończenia wnętrz od 2007 roku. Nie mam ekipy na dziesięć budów naraz, biorę kilka inwestycji w roku i każdą prowadzę osobiście. Dzięki temu wiem, co jest pod każdą płytką i w każdym narożniku. Planujesz wykończenie na 2027? Zadzwoń wcześniej – terminy szybko się zapełniają.
+
+## 11.12.2026 – porządki
+
+- Usunięte 19 starych postów z 2024 (SurferLocal: ogólniki AI, upchana nazwa, budowa domów/dekorator; w tym 1 odrzucony „Pan Tadeusz” i 1 przeterminowana oferta −10% na suchą zabudowę). Za zgodą właściciela.
+- Na profilu zostały tylko posty z serii 2026 (#1–#10).
