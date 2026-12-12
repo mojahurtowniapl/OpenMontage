@@ -69,6 +69,8 @@ Planujesz [typ pracy] w [miasto] i okolicach? Bezpłatna wycena.
 CTA: Zadzwoń
 ```
 
+**Każdy post pisany i sprawdzany wg [kodeks-postow.md](kodeks-postow.md) (Kodeks postów Imperio, od 12.12.2026).**
+
 Zasady: naturalne frazy lokalne (miasto/dzielnica), konkretne liczby, zawsze CTA (Zadzwoń / Więcej), 1 zdjęcie główne z realizacji, zero numeru telefonu w treści (Google odrzuca).
 
 ## 4. Opinie – największa dźwignia
