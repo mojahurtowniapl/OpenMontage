@@ -15,6 +15,11 @@ Rytm: 1 post/tydz., środa 8:00 (od 02.12.2026). Każdy post: 1 zdjęcie z `5-ZD
 | 7 | 30.12 | Winiary | Prysznic walk-in z odpływem liniowym | 20260402_194543 | zaplanowany 30.12.2026 8:00 (API, 28.11) |
 | 8 | 06.01 | Otusz | Okna dachowe i obróbki | 20260831_090618 | zaplanowany 06.01.2027 8:00 (API, 28.11) |
 | 10 | 13.01 | — | Kto robi – Zygmunt Rolicz | 20260316_135538 | zaplanowany 13.01.2027 8:00 (API, 28.11) |
+| 11 | 20.01 | Otusz | Odbiór gładzi – lampa przy ścianie (kodeks) | 20260826_175233 | zaplanowany 20.01.2027 8:00 (API, 12.12) |
+| 12 | 27.01 | Winiary | Łazienka: to, czego nie widać (kodeks) | 20260618_200459 | zaplanowany 27.01.2027 8:00 (API, 12.12) |
+| 13 | 03.02 | Winiary | Walk-in – „czy nie zaleje?” (kodeks) | 20260402_194552 | zaplanowany 03.02.2027 8:00 (API, 12.12) |
+| 14 | 10.02 | Otusz | Rysa we wnęce okna dachowego (kodeks) | 20260831_090626 | zaplanowany 10.02.2027 8:00 (API, 12.12) |
+| 15 | 17.02 | Otusz | Wiosna 2027 – terminy etapów (kodeks) | 20260922_165053 | zaplanowany 17.02.2027 8:00 (API, 12.12) |
 
 Pełne teksty: w rozmowie z 01.11.2026 (do wklejenia po akceptacji).
 
@@ -42,3 +47,9 @@ Zdjęcia #3–#10 zmniejszone (2048 px), bez EXIF/GPS, wgrane do Markifact (file
 
 - Usunięte 19 starych postów z 2024 (SurferLocal: ogólniki AI, upchana nazwa, budowa domów/dekorator; w tym 1 odrzucony „Pan Tadeusz” i 1 przeterminowana oferta −10% na suchą zabudowę). Za zgodą właściciela.
 - Na profilu zostały tylko posty z serii 2026 (#1–#10).
+
+## 12.12.2026 – posty #11–#15 (wg kodeks-postow.md)
+- Przepisane wg Kodeksu Imperio teksty #6–#10, dodane jako **nowe** posty po 13.01 (stare zostają bez zmian – decyzja właściciela).
+- Usunięte twierdzenia w [nawiasach] (niepotwierdzone); #12 bez „Spokojnych świąt” (styczeń) → „Planujesz remont łazienki? Zadzwoń.”
+- Zdjęcia: 2048×2048, EXIF usunięty; hosting do pobrania przez Google: cdn.openart.ai (Markifact za zaporą Vercel → HTTP 400).
+- Wszystkie 5 w stanie SCHEDULED (sprawdzone 12.12).
