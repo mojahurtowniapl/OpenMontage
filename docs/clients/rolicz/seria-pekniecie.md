@@ -1,6 +1,6 @@
 # Seria „Pęknięcie na styku ścian” – propozycja na wizytówkę Google
 
-Status: **PROJEKT – czeka na akceptację właściciela** (15.12.2026). Nic nie opublikowane.
+Status: **ZAAKCEPTOWANE 15.12.2026.** Posty #16–#19 zaplanowane (pt 08.01–29.01, 8:00). Post premierowy – nd 20.12 po premierze. Filmy V1–V4 – właściciel dodaje ręcznie w aplikacji.
 
 Źródło: rolki 35–39 (OneDrive `2-DO-AKCEPTACJI`) + film poziomy `FILM_pekniecie-styk-scian.mp4` (9:48, premiera YT wkrótce).
 Odbiorca: klient z rysą na ścianie/suficie, która wraca.
@@ -42,7 +42,7 @@ Fakty w [nawiasach] – do potwierdzenia przez właściciela.
 ### #16 – 1 z 4 (post_16_pekniecie.jpg)
 Jeśli na styku ścian w Twoim mieszkaniu wraca ta sama rysa – choć była już szpachlowana i zaklejona siatką – ten post jest dla Ciebie.
 
-Tak wyglądał styk dwóch ścian w mieszkaniu na 10. piętrze [w Poznaniu?]: pęknięcie od podłogi aż do sufitu. Ktoś już je naprawiał – siatka, szpachla, farba. Pękło dalej, dokładnie w tym samym miejscu.
+Tak wyglądał styk dwóch ścian w mieszkaniu na 10. piętrze: pęknięcie od podłogi aż do sufitu. Ktoś już je naprawiał – siatka, szpachla, farba. Pękło dalej, dokładnie w tym samym miejscu.
 
 To nie pech ani słaba farba. Takie rysy mają konkretną przyczynę i dopóki się jej nie uwzględni, każda kolejna warstwa szpachli tylko odkłada problem.
 
@@ -54,7 +54,7 @@ Masz u siebie podobną rysę? Zadzwoń – powiem, czy to ten przypadek.
 ### #17 – 2 z 4 (post_17_dwa-materialy.jpg)
 Jeśli rysa biegnie dokładnie w narożniku, tam gdzie jedna ściana styka się z drugą – to zwykle nie jest wada tynku.
 
-W tym mieszkaniu po zdjęciu starej gładzi wyszło, co jest pod spodem: ściana nośna z bloczków silikatowych i ścianka działowa z bloczków gipsowych [potwierdzić]. Dwa różne materiały, które inaczej reagują na temperaturę i wilgotność. Do tego brak kotew i prętów łączących obie ściany. Budynek pracuje – a każda z tych ścian po swojemu.
+W tym mieszkaniu po zdjęciu starej gładzi wyszło, co jest pod spodem: ściana nośna z bloczków silikatowych i ścianka działowa z innego, lżejszego materiału. Dwa różne materiały, które inaczej reagują na temperaturę i wilgotność. Do tego brak kotew i prętów łączących obie ściany. Budynek pracuje – a każda z tych ścian po swojemu.
 
 Siatka zatopiona w gładzi połączyła je jedną sztywną warstwą. Taka warstwa nie ma wyjścia: musi pęknąć. I pękła.
 
