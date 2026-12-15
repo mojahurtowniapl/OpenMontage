@@ -16,6 +16,7 @@ Odbiorca: klient z rysą na ścianie/suficie, która wraca.
 - **Premiera filmu na YouTube: niedziela 20.12.2026.** Tego dnia osobny post premierowy (poniżej). Przypomnienie ustawione na niedzielę.
 
 ### Post premierowy – nd 20.12 (post_15b_premiera-film.jpg, CTA „Więcej” → link YT)
+**ZAAKCEPTOWANY przez właściciela 15.12.2026** – publikować bez zmian po premierze; brakuje tylko linku YT.
 Jeśli na ścianie w Twoim mieszkaniu wraca pęknięcie – mimo szpachli, siatki i malowania – ten film jest dla Ciebie.
 
 Dziś na naszym kanale YouTube premiera filmu o pęknięciu na styku dwóch ścian. Na przykładzie mieszkania na 10. piętrze pokazuję cały proces krok po kroku: skąd wzięła się rysa od podłogi do sufitu, dlaczego poprzednia naprawa siatką nie pomogła i jak naprawiliśmy styk tak, żeby ściana mogła pracować, a rysa przestała psuć wygląd.
