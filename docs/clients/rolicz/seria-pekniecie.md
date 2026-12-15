@@ -11,6 +11,20 @@ Odbiorca: klient z rysą na ścianie/suficie, która wraca.
 - ROLKA-36, fragment o „światłych i wykształconych” komentujących – sarkazm.
 - FILM ok. 8:25 – żart polityczny.
 
+## Ustalenia 15.12 (właściciel)
+- **Tylko ściany.** Sufity robimy inaczej – nie obiecywać w postach metody na sufity; treści o sufitach właściciel moderuje sam.
+- **Premiera filmu na YouTube: niedziela 20.12.2026.** Tego dnia osobny post premierowy (poniżej). Przypomnienie ustawione na niedzielę.
+
+### Post premierowy – nd 20.12 (post_15b_premiera-film.jpg, CTA „Więcej” → link YT)
+Jeśli na ścianie w Twoim mieszkaniu wraca pęknięcie – mimo szpachli, siatki i malowania – ten film jest dla Ciebie.
+
+Dziś na naszym kanale YouTube premiera filmu o pęknięciu na styku dwóch ścian. Na przykładzie mieszkania na 10. piętrze pokazuję cały proces krok po kroku: skąd wzięła się rysa od podłogi do sufitu, dlaczego poprzednia naprawa siatką nie pomogła i jak naprawiliśmy styk tak, żeby ściana mogła pracować, a rysa przestała psuć wygląd.
+
+Realne mieszkanie, realny problem, całe wykonanie od otwarcia styku po akryl.
+
+W kolejnych tygodniach rozpiszę to tutaj w 4 krótkich postach.
+Masz pęknięcie na ścianie? Obejrzyj film – link pod przyciskiem „Więcej”.
+
 ## A. Filmy do sekcji „Filmy” profilu (≤30 s, pion 1080×1920)
 | Plik | Źródło | Długość | Treść |
 |---|---|---|---|
