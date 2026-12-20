@@ -20,7 +20,7 @@ Rytm: 1 post/tydz., środa 8:00 (od 02.12.2026). Każdy post: 1 zdjęcie z `5-ZD
 | 13 | 03.02 | Winiary | Walk-in – „czy nie zaleje?” (kodeks) | 20260402_194552 | zaplanowany 03.02.2027 8:00 (API, 12.12) |
 | 14 | 10.02 | Otusz | Rysa we wnęce okna dachowego (kodeks) | 20260831_090626 | zaplanowany 10.02.2027 8:00 (API, 12.12) |
 | 15 | 17.02 | Otusz | Wiosna 2027 – terminy etapów (kodeks) | 20260922_165053 | zaplanowany 17.02.2027 8:00 (API, 12.12) |
-| P | 20.12 (nd) | 10. piętro | Premiera filmu YT – pęknięcie na styku ścian | kadr filmu 520 s | zaakceptowany 15.12; publikacja ręcznie po premierze (czeka na link YT, przypomnienie ustawione) |
+| P | 20.12 (nd) | 10. piętro | Premiera filmu YT – pęknięcie na styku ścian | kadr filmu 520 s | opublikowany 20.12 21:06 (po premierze 18:30), CTA Więcej → youtube.com/watch?v=FgjywgQEcB8 – localPosts/6506300631799085785 |
 | 16 | 08.01 (pt) | 10. piętro | Pęknięcie na styku ścian 1/4 – problem | kadr filmu 60 s | zaplanowany 08.01.2027 8:00 (API, 15.12) – localPosts/4606536262681931786 |
 | 17 | 15.01 (pt) | 10. piętro | 2/4 – przyczyna: dwa materiały | kadr 448 s | zaplanowany 15.01.2027 8:00 (API, 15.12) – localPosts/5119818621750641686 |
 | 18 | 22.01 (pt) | 10. piętro | 3/4 – „a fizelina?” | kadr 190 s | zaplanowany 22.01.2027 8:00 (API, 15.12) – localPosts/9008488646999554840 |
